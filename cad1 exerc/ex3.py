@@ -9,8 +9,6 @@ except:ValueError
     
 print("idade inválida.")
 
-idade=int(input("introduza a sua idade:\n"))
-
 #o \n coloca o cursosr na linha devbaixo 
 
 nome_completo = nome + "" + apelido
